@@ -1,0 +1,34 @@
+[
+  {
+    "ContainingType": "AdService.Controllers.AdPlatformsController",
+    "Method": "Get",
+    "RelativePath": "api/AdPlatforms",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "location",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AdService.Controllers.AdPlatformsController",
+    "Method": "Load",
+    "RelativePath": "api/AdPlatforms/load",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "fileContent",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
